@@ -1,0 +1,80 @@
+
+.neumorphic-inset:active{
+    box-shadow: inset 10px 10px 20px #a3b1c6 , inset -10px -10px 20px #ffffff;
+}
+.neumorphic-inset2:active{
+    box-shadow: inset 0.5px 0px 5px #bab6b6 , inset -0.5px -0px 5px #ffffff;
+}
+.neumorphic{
+    box-shadow:  10px 10px 20px #a3b1c6,  -10px -10px 20px #ffffff;
+}
+.socket{
+    box-shadow: -5px 10px 20px  #a3b1c6,  -10px -10px 20px #ffffff;
+    background: light-dark(hsl(0 0% 90%), hsl( 0, 0%, 0%));
+    inset:0;
+}
+#acceptBg{
+ scale: 1.05;
+ box-shadow:  10px 10px 20px #4f8e51,  -10px -10px 20px #5dea7c;
+ transition: ease 0.5s ;
+}
+#failedBg{
+ scale: 1.05;
+ box-shadow:  10px 10px 20px #8e4f4f,  -10px -10px 20px #ea5d5d;
+ transition: ease 0.5s ;
+}
+#newtaskBg{
+ scale: 1.05;
+ box-shadow:  10px 10px 20px #4f718e,  -10px -10px 20px #5db9ea;
+ transition: ease 0.5s ;
+}
+#completedBg{
+ scale: 1.05;
+ box-shadow:  10px 10px 20px #8e8d4f,  -10px -10px 20px #e1ea5d;
+ transition: ease 0.5s ;
+}
+
+.mbox{
+    transition: ease 0.5s;
+}
+.mbox:hover{
+ scale: 1.05;
+}
+.smbox{
+    transition: ease 0.5s;
+}
+.smbox:hover{
+ background-color: #9cb4ca;
+}
+  
+/* loader.css */
+.loader-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh; /* Example: center in viewport */
+      position: absolute;
+      left: 0px;
+      z-index: 2;
+      backdrop-filter: blur(3px);
+    }
+
+.spinner {
+      border: 5px solid rgba(0, 0, 0, 0.1);
+      border-top: 6px solid #3498db; /* Blue spinner */
+      border-radius: 50%;
+      width: 70px;
+      position: relative;
+      bottom: 80px;
+      height: 70px;
+      animation: spin 1s linear infinite;
+      z-index: 2;
+    }
+
+@keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+.mindex{
+    z-index:-1;
+}
